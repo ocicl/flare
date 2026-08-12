@@ -6,4 +6,4 @@ Easy particle systems with fine grained control.
 | source  | git:https://codeberg.org/shinmera/flare.git |
 | commit  | 1f733e9                                   |
 | systems | flare                                     |
-|---------+-------------------------------------------|
+|---------+-------------------------------------------| 
